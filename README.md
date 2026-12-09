@@ -7,6 +7,25 @@ Course project for CSE 598 Statistical Learning Theory, Arizona State University
 
 **Full report:** [`report.pdf`](report.pdf)
 
+**Stack:** Python · scikit-learn (One-Class SVM, LOF, Isolation Forest) · pandas · NumPy · Matplotlib · CICIDS2017 (CICFlowMeter features)
+
+![Robustness to hidden attacks in training data](contamination_plot.png)
+*Just 1% hidden attacks in the training data cuts detection sharply for every model: the main finding of this project.*
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    A[CICIDS2017<br/>Wednesday flows<br/>692,703 rows] --> B[Cleaning<br/>inf/NaN, duplicates,<br/>constant + copied columns]
+    B --> C[610,492 flows<br/>62 features]
+    C --> D[Split normal traffic<br/>train / validation / test]
+    D --> E[Preprocess<br/>signed log + scaling<br/>fit on train only]
+    E --> F[Detectors<br/>Isolation Forest<br/>LOF · One-Class SVM]
+    F --> G[Threshold<br/>95th percentile of<br/>training scores]
+    G --> H[Label-free model selection<br/>validation false alarms ≤ 6%]
+    H --> I[Test once<br/>normal + DoS + Heartbleed]
+```
+
 ## Why this matters
 
 Real networks have lots of normal traffic but very few labelled attacks, and new attacks have no labels at all.
@@ -31,6 +50,18 @@ DoS Hulk, GoldenEye, slowloris, Slowhttptest and Heartbleed attacks:
 - **No model catches every attack:** LOF misses all Heartbleed flows; Isolation Forest catches only 23% of GoldenEye.
 - **Biggest weakness, contaminated training data:** hiding just 1% attack traffic in the training set drops LOF's
   ROC-AUC from 0.956 to 0.605 and the SVM's recall from 93% to 39%.
+
+### Bias-variance trade-off
+
+![Complexity sweep for LOF and One-Class SVM](tuning_plot.png)
+
+### Learning curve
+
+![Training size vs test performance](size_plot.png)
+
+### ROC curves (baseline)
+
+![ROC curves](roc_curves.png)
 
 ## Machine learning angle
 
