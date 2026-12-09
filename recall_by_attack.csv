@@ -1,0 +1,6 @@
+Attack type (share detected),Isolation Forest,Local Outlier Factor,One-Class SVM
+DoS GoldenEye,0.225,0.523,0.512
+DoS Hulk,0.63,0.863,0.792
+DoS Slowhttptest,0.837,0.362,0.983
+DoS slowloris,0.575,0.753,0.935
+Heartbleed,1.0,0.0,1.0

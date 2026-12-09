@@ -1,0 +1,19 @@
+Contamination,Model,ROC-AUC,Recall,Test false alarm
+0.0,Isolation Forest,0.9419,0.613,0.0485
+0.0,LOF (tuned),0.9556,0.8283,0.056
+0.0,One-Class SVM (tuned),0.9772,0.9299,0.0508
+0.01,Isolation Forest,0.936,0.3846,0.0452
+0.01,LOF (tuned),0.6048,0.1984,0.0541
+0.01,One-Class SVM (tuned),0.8428,0.3928,0.0477
+0.02,Isolation Forest,0.9168,0.0854,0.0466
+0.02,LOF (tuned),0.5438,0.1178,0.0546
+0.02,One-Class SVM (tuned),0.8273,0.2829,0.0468
+0.05,Isolation Forest,0.8502,0.0579,0.047
+0.05,LOF (tuned),0.5157,0.0736,0.0562
+0.05,One-Class SVM (tuned),0.7727,0.1589,0.0468
+0.1,Isolation Forest,0.6901,0.0581,0.0454
+0.1,LOF (tuned),0.5239,0.0622,0.0567
+0.1,One-Class SVM (tuned),0.7439,0.1034,0.0461
+0.2,Isolation Forest,0.5081,0.0564,0.0462
+0.2,LOF (tuned),0.4962,0.0407,0.0607
+0.2,One-Class SVM (tuned),0.7016,0.0666,0.0486

@@ -1,0 +1,12 @@
+# Python environment
+venv/
+__pycache__/
+
+# Raw and cleaned data (too large for GitHub; download from CIC instead)
+*.zip
+MachineLearningCSV/
+*.csv
+
+# Keep the small result tables
+!results_*.csv
+!recall_by_attack*.csv

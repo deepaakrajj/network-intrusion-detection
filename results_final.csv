@@ -1,0 +1,4 @@
+Model,Val false alarm,ROC-AUC,PR-AUC,Precision,Recall,F1,Test false alarm,Seconds
+Isolation Forest,0.052,0.942,0.886,0.927,0.613,0.738,0.048,1.443
+LOF (tuned),0.055,0.956,0.934,0.937,0.828,0.879,0.056,1.714
+One-Class SVM (tuned),0.051,0.977,0.975,0.948,0.93,0.939,0.051,8.271
