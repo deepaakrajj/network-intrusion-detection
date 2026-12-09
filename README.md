@@ -15,7 +15,7 @@ Course project for CSE 598 Statistical Learning Theory, Arizona State University
 ## Pipeline
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[CICIDS2017<br/>Wednesday flows<br/>692,703 rows] --> B[Cleaning<br/>inf/NaN, duplicates,<br/>constant + copied columns]
     B --> C[610,492 flows<br/>62 features]
     C --> D[Split normal traffic<br/>train / validation / test]
